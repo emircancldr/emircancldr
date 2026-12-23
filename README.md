@@ -1,52 +1,77 @@
-# Hİ,I'm Emircan Çaldır 
+<div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/emircancldr) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([(https://www.linkedin.com/in/emircancaldir/)](https://www.linkedin.com/in/emircancaldir/)) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:emircancaldir02@gmail.com) 
-#
-# My Apps
-# REPRA — Fitness Antrenman Takibi
+<img src="banner.svg" alt="Emircan Çaldır, 4th-year Computer Engineering Student" width="100%" />
 
-[App Store Link](https://apps.apple.com/tr/app/repra/id6758919554?l=tr)
+# Hi, I'm Emircan 👋
 
-![A6A84196-677C-40A8-9AEC-4708EF5560C1](https://github.com/user-attachments/assets/e1416a38-dcc3-47ae-a4bd-ccd2b1866b9b)
+📍 Adana, Türkiye
 
-REPRA is a minimal and fast workout tracker that lets users create workouts and track them set-by-set / rep-by-rep.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emircancaldir/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emircancaldir02@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/emircancldr)
 
-# YKS Sıralama Hesaplayıcı — YKS'tahmini sıralamana uygun üniversiteler ve konumları
-
-[App Store Link](https://apps.apple.com/tr/app/yks-siralama-hesaplayici/id6760377290?l=tr)
-
-<img width="3897" height="2050" alt="F5779B30-7C23-4017-8963-5716F39EE5F2" src="https://github.com/user-attachments/assets/f4f0e410-e2a2-4d3f-a6ef-6a5729653c7d" />
-
-Find out your estimated ranking and score instantly according to the current YKS (TYT-AYT-YDT) coefficients! View the universities and their locations that match your ranking!
-
-# YKS Porsuğu — YKS'ye Dair Her Şey 
-
-[App Store Link](https://apps.apple.com/tr/app/yks-porsu%C4%9Fu/id6762938308?l=tr)
-
-<img width="3897" height="2050" alt="7AB0FC44-933B-4B11-A115-090AF19BCB69" src="https://github.com/user-attachments/assets/95fb11aa-66b8-4c56-8326-29c64f5d2576" />
-
-This is an exam preparation application I developed for students preparing for the YKS exam.
+</div>
 
 ## About Me
 
-- Mobile App Developer (React Native) & Backend Developer (.NET) — CS (English) 3rd year student
-- Focused on clean, scalable app architecture: REST API integrations, secure token storage (Secure Store), and maintainable global state with Zustand (backend-ready design)
-- Open to **remote** opportunities; enjoy building minimal, fast, user-friendly products
+- 📱 I build and publish mobile apps on the App Store and Google Play
+- 🤖 Currently working on fine-tuning local LLMs for the AI coach in Reprafit
+- 🌱 Learning SwiftUI, with basic knowledge of .NET
+- 🎯 Looking for a **long-term internship** (February – May 2027), graduating in May 2027
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=emircancldr&theme=chartreuse-dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=emircancldr&theme=chartreuse-dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=emircancldr&theme=chartreuse-dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## 🚀 Featured Project: Reprafit – AI Fitness Coach
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=emircancldr&theme=shadow_blue&no-frame=false&no-bg=false&margin-w=4)
+<div align="center">
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<img src="reprafit.png" alt="Reprafit screenshots: home screen, AI coach chat, voice briefing and nutrition plan" width="100%" />
 
----
-[![](https://visitcount.itsvg.in/api?id=emircancldr&icon=5&color=0)](https://visitcount.itsvg.in)
+[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/tr/app/repra/id6758919554?l=tr)
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.anonymous.antremanTakip)
+[![Website](https://img.shields.io/badge/reprafit.com-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://reprafit.com)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
+
+An AI-powered fitness app that brings training, nutrition and progress tracking together.
+
+- 💬 **AI Coach:** chat about workouts, nutrition and progress
+- 🎯 **Personalized plans:** workouts and meals tailored to your goals
+- 🎧 **Voice briefings:** your weekly plan, explained out loud
+- 📈 **Tracking:** sets and reps, body measurements, progress photos, calorie estimates from food photos
+- 🧠 **Weekly AI reports** on your progress
+
+**Built with:** React Native · Supabase · OpenAI API
+
+## 📚 Other Apps
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://apps.apple.com/tr/app/yks-porsu%C4%9Fu/id6762938308?l=tr"><img src="https://github.com/user-attachments/assets/95fb11aa-66b8-4c56-8326-29c64f5d2576" alt="YKS Porsuğu screenshots" width="100%" /></a>
+      <h3>YKS Porsuğu</h3>
+      <p><b>Study companion for the university entrance exam</b></p>
+      <p>Study timer, mock exam analytics, Q&amp;A forum, leaderboard and ranking estimator.</p>
+      <a href="https://apps.apple.com/tr/app/yks-porsu%C4%9Fu/id6762938308?l=tr"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="YKS Porsuğu on the App Store" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://apps.apple.com/tr/app/yks-siralama-hesaplayici/id6760377290?l=tr"><img src="https://github.com/user-attachments/assets/f4f0e410-e2a2-4d3f-a6ef-6a5729653c7d" alt="YKS Sıralama Hesaplayıcı screenshots" width="100%" /></a>
+      <h3>YKS Sıralama Hesaplayıcı</h3>
+      <p><b>Score and ranking calculator</b></p>
+      <p>Estimates your YKS score and ranking, and shows matching universities on a map.</p>
+      <a href="https://apps.apple.com/tr/app/yks-siralama-hesaplayici/id6760377290?l=tr"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="YKS Sıralama Hesaplayıcı on the App Store" /></a>
+    </td>
+  </tr>
+</table>
+
+## 💻 Tech Stack
+
+**Mobile**
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-1C1E24?style=flat-square&logo=expo&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square) ![React Query](https://img.shields.io/badge/React_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+
+**Backend & Data**
+
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Other**
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=FFDD54) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
